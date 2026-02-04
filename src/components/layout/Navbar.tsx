@@ -1,29 +1,50 @@
-import Link from 'next/link';
-import { Menu, Phone, Home } from 'lucide-react';
+import Link from "next/link";
+import { Menu, Phone, Home } from "lucide-react";
 
 export default function Navbar() {
   return (
-    <nav className="bg-blue-900 text-white shadow-lg">
+    <nav className="bg-white shadow-sm sticky top-0 z-50">
       <div className="container mx-auto px-4 py-4 flex justify-between items-center">
-        <Link href="/" className="flex items-center space-x-2 text-2xl font-bold">
-          <Home className="w-8 h-8 text-blue-400" />
-          <span>EmlakOfisi</span>
+        <Link href="/" className="flex flex-col">
+          <div className="flex items-center space-x-2">
+            {/* Simple house icon or logo placeholder */}
+            <Home className="w-8 h-8 text-red-600" />
+            <span className="text-3xl font-black text-red-600 tracking-tight">
+              SİTE EMLAK
+            </span>
+          </div>
+          <span className="text-[10px] text-gray-500 font-bold tracking-widest pl-10 -mt-1 uppercase">
+            Alım - Satım - Kiralama
+          </span>
         </Link>
-        
-        <div className="hidden md:flex space-x-8 items-center">
-          <Link href="/" className="hover:text-blue-300 transition-colors">Anasayfa</Link>
-          <Link href="/satilik" className="hover:text-blue-300 transition-colors">Satılık</Link>
-          <Link href="/kiralik" className="hover:text-blue-300 transition-colors">Kiralık</Link>
-          <Link href="/iletisim" className="hover:text-blue-300 transition-colors">İletişim</Link>
-        </div>
 
-        <div className="hidden md:flex items-center space-x-2 bg-blue-800 px-4 py-2 rounded-full hover:bg-blue-700 transition-colors cursor-pointer">
-          <Phone className="w-4 h-4" />
-          <span className="font-semibold">0532 123 45 67</span>
+        <div className="hidden md:flex space-x-8 items-center font-medium text-gray-700">
+          <Link href="/" className="hover:text-red-600 transition-colors">
+            Anasayfa
+          </Link>
+          <Link
+            href="/ilanlar"
+            className="hover:text-red-600 transition-colors"
+          >
+            Tüm İlanlar
+          </Link>
+          <Link
+            href="/hakkimizda"
+            className="hover:text-red-600 transition-colors"
+          >
+            Kurumsal
+          </Link>
+
+          <Link
+            href="/iletisim"
+            className="bg-red-600 text-white px-6 py-2.5 rounded-full hover:bg-red-700 transition-all shadow-lg hover:shadow-red-200 flex items-center"
+          >
+            İletişim
+          </Link>
         </div>
 
         {/* Mobile Menu Button */}
-        <button className="md:hidden p-2 hover:bg-blue-800 rounded">
+        <button className="md:hidden p-2 text-gray-700 hover:bg-gray-100 rounded-lg">
           <Menu className="w-6 h-6" />
         </button>
       </div>

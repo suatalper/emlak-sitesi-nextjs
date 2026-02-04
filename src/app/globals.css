@@ -2,11 +2,21 @@
 
 :root {
   --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 214, 219, 220;
+  --background-start-rgb: 255, 255, 255;
   --background-end-rgb: 255, 255, 255;
 }
 
 body {
   color: rgb(var(--foreground-rgb));
   background: white;
+}
+
+@layer utilities {
+  .clip-wave-bottom {
+    clip-path: polygon(100% 0, 100% 85%, 50% 100%, 0 85%, 0 0);
+  }
+
+  .clip-wave-top {
+    clip-path: polygon(100% 0, 100% 100%, 0 100%, 0 15%, 50% 0);
+  }
 }
