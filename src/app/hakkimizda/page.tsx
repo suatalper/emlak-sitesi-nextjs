@@ -3,7 +3,7 @@ import Footer from "@/components/layout/Footer";
 
 export default function AboutPage() {
   return (
-    <main className="min-h-[100dvh] bg-gray-50">
+    <main className="min-h-dvh bg-gray-50">
       <Navbar />
       <div className="container mx-auto px-4 py-20 text-center">
         <h1 className="text-4xl font-bold text-gray-900 mb-6">Hakkımızda</h1>

@@ -99,10 +99,10 @@ export default function ListingsPage() {
   }, [filters]);
 
   return (
-    <main className="min-h-[100dvh] bg-gray-50 flex flex-col">
+    <main className="min-h-dvh bg-gray-50 flex flex-col">
       <Navbar />
 
-      <div className="container mx-auto px-4 py-8 flex-grow">
+      <div className="container mx-auto px-4 py-8 grow">
         {/* Mobile Filter Toggle */}
         <div className="lg:hidden mb-6 sticky top-20 z-30">
           <button

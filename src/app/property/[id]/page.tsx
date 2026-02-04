@@ -1,8 +1,12 @@
 import { properties } from "@/lib/data";
+import ActionButtons from "@/components/ActionButtons";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/contact/ContactSection";
 import BackButton from "@/components/ui/BackButton";
+
+import SimilarListings from "@/components/property/SimilarListings";
+import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { MapPin, Ruler, CheckCircle2 } from "lucide-react";
 import Image from "next/image";
 
@@ -27,7 +31,7 @@ export default async function PropertyPage(props: {
   }
 
   return (
-    <main className="min-h-[100dvh] bg-gray-50">
+    <main className="min-h-dvh bg-gray-50">
       <Navbar />
 
       {/* Property Header/Gallery */}
@@ -43,7 +47,23 @@ export default async function PropertyPage(props: {
 
         <div className="absolute top-24 left-0 w-full px-4 md:px-8 z-10">
           <div className="container mx-auto">
-            <BackButton />
+            <div className="mb-4 hidden md:block print:hidden">
+              <Breadcrumbs
+                items={[
+                  { label: "İlanlar", href: "/ilanlar" },
+                  {
+                    label: property.category,
+                    href: `/ilanlar?category=${property.category}`,
+                  },
+                  { label: property.title },
+                ]}
+              />
+            </div>
+
+            <div className="flex justify-between items-center">
+              <BackButton />
+              <ActionButtons propertyId={property.id} />
+            </div>
           </div>
         </div>
 

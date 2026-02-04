@@ -4,7 +4,7 @@ import ContactSection from "@/components/contact/ContactSection";
 
 export default function ContactPage() {
   return (
-    <main className="min-h-[100dvh] bg-gray-50">
+    <main className="min-h-dvh bg-gray-50">
       <Navbar />
       <div className="pt-10">
         <ContactSection />

@@ -1,16 +1,10 @@
 @import "tailwindcss";
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-start-rgb: 255, 255, 255;
-  --background-end-rgb: 255, 255, 255;
+@theme {
+  --color-primary: #dc2626; /* red-600 */
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: white;
-}
-
+/* Custom Utilities if needed */
 @layer utilities {
   .clip-wave-bottom {
     clip-path: polygon(100% 0, 100% 85%, 50% 100%, 0 85%, 0 0);
@@ -18,5 +12,45 @@ body {
 
   .clip-wave-top {
     clip-path: polygon(100% 0, 100% 100%, 0 100%, 0 15%, 50% 0);
+  }
+}
+
+/* Print Styles */
+@media print {
+  /* Hide UI elements */
+  nav,
+  footer,
+  button,
+  .print\:hidden,
+  #contact,
+  .fixed {
+    display: none !important;
+  }
+
+  /* Reset background colors for printing */
+  body,
+  main,
+  section {
+    background-color: white !important;
+    color: black !important;
+  }
+
+  /* Ensure content fits */
+  .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Show Print Footer */
+  body::after {
+    content: "Suat Emlak - İSTOÇ Ticari Gayrimenkul Uzmanı | 0532 662 04 67 | www.suatemlak.com";
+    display: block;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    margin-top: 40px;
+    font-size: 12px;
+    color: #666;
   }
 }

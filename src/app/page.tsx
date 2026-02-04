@@ -6,7 +6,7 @@ import Footer from "@/components/layout/Footer";
 
 export default function Home() {
   return (
-    <main className="min-h-[100dvh] bg-gray-50">
+    <main className="min-h-dvh bg-gray-50">
       <Navbar />
       <HeroSection />
 

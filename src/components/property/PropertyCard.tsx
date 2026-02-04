@@ -8,6 +8,7 @@ import {
   Truck,
   ArrowUpFromLine,
 } from "lucide-react";
+import FavoriteButton from "@/components/ui/FavoriteButton";
 
 interface PropertyCardProps {
   property: Property;
@@ -26,6 +27,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
         />
         <div className="absolute top-4 right-4 flex space-x-2 z-20">
+          <FavoriteButton propertyId={property.id} size={20} />
           <span
             className={`px-4 py-1.5 rounded-xl text-xs font-bold text-white uppercase tracking-wider ${
               property.type === "Kiralık" ? "bg-orange-500" : "bg-red-600"

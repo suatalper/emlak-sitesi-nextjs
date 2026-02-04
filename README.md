@@ -17,13 +17,17 @@ Bu proje, geleneksel konut emlak sitelerinden farklı olarak **Ticari Gayrimenku
 - **🔍 Gelişmiş Kenar Çubuğu Filtreleme:** Kullanıcılar Kategori (Ada Dükkanı, Plaza, Depo), Min. Tavan Yüksekliği ve teknik özelliklere göre anlık filtreleme yapabilir.
 - **📱 Tam Mobil Uyumluluk:** iOS ve Android cihazlarda kusursuz çalışan, `100dvh` (Dynamic Viewport Height) teknolojisi ile optimize edilmiş responsive tasarım.
 - **⚡ Yüksek Performans:** Next.js 14 App Router ve Server Components mimarisi ile ultra hızlı sayfa geçişleri.
+- **❤️ Favoriler ve Bildirimler:** Kullanıcılar ilanları favorilerine ekleyebilir. `localStorage` tabanlı kalıcı favori sistemi ve modern "Toast" (kullanıcı bilgilendirme) balonları ile etkileşimli deneyim sunar.
+- **🖨️ Akıllı Yazdırma / PDF:** İlan detay sayfaları, A4 kağıdına uygun çıktı alınacak şekilde (gereksiz buton ve menülerden arındırılarak) optimize edilmiştir.
+- **🧭 Kolay Navigasyon (Breadcrumbs):** Kullanıcıların site içinde kaybolmadan gezinebilmesi için hiyerarşik menü yapısı.
 - **🍏 Safari/iOS Uyumluluğu:** Eski iOS sürümleri için ES6 hedefli derleme ve WebKit uyumluluk yamaları içerir.
 
 ## 🛠️ Teknolojiler
 
 - **Core:** [Next.js 14](https://nextjs.org/) (App Router)
 - **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **UI Components:** [React Hot Toast](https://react-hot-toast.com/) (Notifications)
 - **Icons:** [Lucide React](https://lucide.dev/)
 - **Deployment:** Vercel (Recommended)
 
